@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ហាងលក់សម្លៀកបំពាក់</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./function.js"></script>
+</head>
+<body>
+
+<div class="bg-glow-1"></div>
+<div class="bg-glow-2"></div>
+
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <a href="#" class="logo-wrapper">
+                <div class="logo-bg-effect"></div>
+                <h2>🛍️ ហាងលក់សម្លៀកបំពាក់</h2>
+            </a>
+        </div>
+        <div class="cart-icon-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span>
+        </div>
+    </div>
+</header>
+
+<div class="main-container">
+    <aside class="sidebar">
+        <h3>ប្រភេទផលិតផល</h3>
+        <ul>
+            <li class="fade-in-item"><i class="fas fa-tshirt"></i><a href="./Web.html">សម្លៀកបំពាក់បុរស</a></li>
+            <li class="fade-in-item"><i class="fa-brands fa-redhat"></i> <a href="./hat shop.html">មួក</a></li>
+            <li class="fade-in-item"><i class="fa-solid fa-glasses"></i> <a href="./glass shop.html">វែនតា</a></li>
+            <li class="fade-in-item"><i class="fas fa-envelope"></i> <a href="https://t.me/PheakTraChout">កន្លែងសាកសួរព័ត៏មាន</a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <h2 style="margin-bottom: 25px; font-weight: 700;" class="section-title">សម្លៀកបំពាក់ទាន់សម័យ 👕</h2>
+        <div class="product-grid" id="product-list">
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/CSMSSCT7798_1_4aaa1c69-f3fe-4880-95b2-7316a91bc6a8.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Crosshatch-Tactile Oversized Shirt</h3>
+                    <p class="price">$30.00</p>
+                    <button class="buy-btn" onclick="addToCart('Crosshatch-Tactile Oversized Shirt', 30.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="img/GreenSpiralFloralEmbroideryShirt_7_0c021d98-9afa-4a76-aba6-390a3b812f7e.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Green Spiral Floral Embroidery Shirt</h3>
+                    <p class="price">$25.00</p>
+                    <button class="buy-btn" onclick="addToCart('Green Spiral Floral Embroidery Shirt', 25.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="img/PinstripedNavyBlueCottonShirt_6.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Pinstriped Navy Blue Cotton Shirt</h3>
+                    <p class="price">$35.00</p>
+                    <button class="buy-btn" onclick="addToCart('Pinstriped Navy Blue Cotton Shirt', 35.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/MetallicBirdBroochBlackDesignerShirt_1.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Metallic Bird Brooch Black Designer Shirt</h3>
+                    <p class="price">$40.00</p>
+                    <button class="buy-btn" onclick="addToCart('Metallic Bird Brooch Black Designer Shirt', 40.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/DarkPurpleFrontPanelOpenPleatshirt_3.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Dark Purple Front Panel Open Pleat shirt</h3>
+                    <p class="price">$35.00</p>
+                    <button class="buy-btn" onclick="addToCart('Dark Purple Front Panel Open Pleat shirt', 35.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/WhiteTexturedCheckKnitShirt_2.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>White Textured Check Knit Shirt</h3>
+                    <p class="price">$30.00</p>
+                    <button class="buy-btn" onclick="addToCart('White Textured Check Knit Shirt', 30.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/CSMOVSRT7609_1_b3309dc8-5414-4cf1-b982-690b7e08d5b1.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Vignette-Checkered Oversized Shirt</h3>
+                    <p class="price">$35.00</p>
+                    <button class="buy-btn" onclick="addToCart('Vignette-Checkered Oversized Shirt', 35.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="img-box">
+                    <img src="./img/BlackMultiGraphicPrintedShirt_5.webp" alt="Product">
+                </div>
+                <div class="p-info">
+                    <h3>Black Multi Graphic Printed Shirt</h3>
+                    <p class="price">$30.00</p>
+                    <button class="buy-btn" onclick="addToCart('Black Multi Graphic Printed Shirt', 30.00)">
+                        <i class="fas fa-plus-circle"></i> បន្ថែមក្នុងកន្ត្រក
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+<div id="cart-sidebar" class="cart-sidebar">
+    <div style="padding: 20px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
+        <h3 style="font-weight: 700;">កន្ត្រកទំនិញ</h3>
+        <span style="cursor:pointer; font-size: 24px;" onclick="toggleCart()">&times;</span>
+    </div>
+    <div id="cart-items-list">
+        <p style="text-align:center; color:#94a3b8; margin-top: 20px;">មិនទាន់មានទំនិញ</p>
+    </div>
+    <div style="padding: 25px; border-top: 1px solid #eee;">
+        <div style="display:flex; justify-content:space-between; font-weight:700; font-size: 20px; margin-bottom: 20px;">
+            <span>សរុប៖</span>
+            <span id="cart-total-price" style="color:var(--accent-color);">$0.00</span>
+        </div>
+        <button class="buy-btn" style="padding: 15px;" onclick="openCheckout()">ទៅកាន់ការទូទាត់</button>
+    </div>
+</div>
+
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <h2>🚚 ព័ត៌មានដឹកជញ្ជូន</h2>
+        <p style="text-align: center; color: #64748b; font-size: 14px; margin-bottom: 20px;">សូមបំពេញព័ត៌មានខាងក្រោម</p>
+        
+        <div id="order-summary" class="mini-summary"></div>
+        
+        <div class="input-group">
+            <i class="fas fa-user input-icon"></i>
+            <input type="text" id="cust-name" required placeholder=" ">
+            <label>ឈ្មោះអ្នកទិញ</label>
+        </div>
+
+        <div class="input-group">
+            <i class="fas fa-phone-alt input-icon"></i>
+            <input type="text" id="cust-phone" required placeholder=" ">
+            <label>លេខទូរស័ព្ទ</label>
+        </div>
+
+        <div class="input-group" style="margin-bottom: 10px;">
+            <i class="fas fa-map-marker-alt input-icon"></i>
+            <textarea id="cust-address" required placeholder=" " rows="3"></textarea>
+            <label>អាសយដ្ឋានលម្អិត</label>
+        </div>
+        
+        <!-- ប៊ូតុងចាប់ទីតាំងថ្មី -->
+        <button type="button" id="get-location-btn" onclick="getCurrentLocation()" style="width: 100%; padding: 12px; background: #f8fafc; border: 2px dashed #6366f1; color: #6366f1; border-radius: 14px; cursor: pointer; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 8px; transition: 0.3s;">
+            <i class="fas fa-crosshairs"></i> ចាប់យកទីតាំងបច្ចុប្បន្នរបស់អ្នក
+        </button>
+                
+        <div class="btn-group">
+            <button class="cancel-btn" onclick="closeCheckout()">បោះបង់</button>
+            <button class="confirm-btn" onclick="submitOrder()">
+                <i class="fas fa-paper-plane"></i> បញ្ជាក់ការទិញ
+            </button>
+        </div>  
+    </div>
+</div>
+
+
+
+
+</body>
+</html>
